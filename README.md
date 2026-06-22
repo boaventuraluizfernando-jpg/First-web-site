@@ -1,2 +1,2 @@
-# First-web-site
-a simple web site to train my HTML,CSS abilities 
+#primmeiro-web-site
+Um web site para treinar minhas habilidades de programação.
